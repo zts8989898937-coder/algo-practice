@@ -216,6 +216,68 @@
         "panel": "shared",
         "clear": false
       }
+    },
+    {
+      "label": "AC: 拉取 ABC/ARC 题目并创建目录",
+      "type": "shell",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/tools/ac_tool.py",
+        "sync",
+        "${input:acProblem}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": true,
+        "clear": true
+      }
+    },
+    {
+      "label": "AC: 查看近期提交",
+      "type": "shell",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/tools/ac_tool.py",
+        "subs",
+        "-n",
+        "15"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": true,
+        "clear": true
+      }
+    },
+    {
+      "label": "AC: 查看未过错题",
+      "type": "shell",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/tools/ac_tool.py",
+        "wrongs",
+        "-n",
+        "15"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "focus": true,
+        "clear": true
+      }
     }
   ],
   "inputs": [
@@ -223,6 +285,11 @@
       "id": "cfProblem",
       "type": "promptString",
       "description": "输入 Codeforces 题号或链接（例如 2037C 或 https://codeforces.com/contest/2037/problem/C）"
+    },
+    {
+      "id": "acProblem",
+      "type": "promptString",
+      "description": "输入 AtCoder 题号或链接（例如 abc350_c 或 https://atcoder.jp/contests/abc350/tasks/abc350_c）"
     }
   ]
 }

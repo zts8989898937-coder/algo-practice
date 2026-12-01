@@ -1,0 +1,6 @@
+CompileFlags:
+  Add: [-std=c++17, -DLOCAL, -Wall]
+  Compiler: /usr/bin/g++
+Diagnostics:
+  ClangTidy:
+    Remove: [modernize-*, readability-*, cppcoreguidelines-*, bugprone-easily-swappable-parameters]

@@ -36,7 +36,6 @@
   "C_Cpp.default.compilerPath": "/usr/bin/g++",
   "terminal.integrated.defaultProfile.linux": "fish",
   "terminal.integrated.scrollback": 5000,
-  "clangd.path": "/usr/local/bin/clangd",
   "clangd.checkUpdates": false,
   "clangd.onConfigChanged": "restart",
   "python.defaultInterpreterPath": "/usr/bin/python3",
